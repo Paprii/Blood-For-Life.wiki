@@ -14,17 +14,17 @@ Developing accurate documentation, particularly for complex components or databa
 
 With Document! X, documentation can be automatically produced throughout design and development without requiring investment of developer resources, providing development teams with an accurate and up to date reference and allowing new developers to jump the learning curve of new components and schemas. Document! X makes producing documentation a natural and productive activity for developers and technical writers alike.
 
-*Fast, accurate, professional quality documentation;
-*Market leading authoring tools for creating supplementary content;
-*Automatically uses source content where available (.NET xml source comments, Web Service Definition descriptions, SQL Server Extended Properties, SQL/T-SQL/PL-SQL source comments, XSD Annotations, Javascript JsDoc or Xml format source comments, Java Javadoc format source comments, COM HelpStrings );
-*Customizable HTML based template driven output can be adapted to your requirements and ships with standard phrases pre-translated to 9 different languages.
+1.Fast, accurate, professional quality documentation;
+2.Market leading authoring tools for creating supplementary content;
+3.Automatically uses source content where available (.NET xml source comments, Web Service Definition descriptions, SQL Server Extended Properties, SQL/T-SQL/PL-SQL source comments, XSD Annotations, Javascript JsDoc or Xml format source comments, Java Javadoc format source comments, COM HelpStrings );
+4.Customizable HTML based template driven output can be adapted to your requirements and ships with standard phrases pre-translated to 9 different languages.
 
 
 # Restrictions:
 
-*Document! X's input format is text binary.On the other hand, Doxygen and javadoc's input format is text.
-*Document! X's support only windows.On the other hand,Doxygen and javadoc support any operating system.
-*Possiblity of extended customization of Document! X is customizable HTML based templates, custom comment tags and Doxygen is with XSLT
+1.Document! X's input format is text binary.On the other hand, Doxygen and javadoc's input format is text.
+2.Document! X's support only windows.On the other hand,Doxygen and javadoc support any operating system.
+3.Possiblity of extended customization of Document! X is customizable HTML based templates, custom comment tags and Doxygen is with XSLT
 
 
 
