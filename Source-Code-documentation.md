@@ -31,3 +31,7 @@ With Document! X, documentation can be automatically produced throughout design 
 ![dotnet_light_overload](https://user-images.githubusercontent.com/73606458/110305831-51d62280-8027-11eb-8d57-94b84055f5bf.png)
 
 
+![javascript_light_method](https://user-images.githubusercontent.com/73606458/110305987-821dc100-8027-11eb-974d-827f244ee877.png)
+
+
+
