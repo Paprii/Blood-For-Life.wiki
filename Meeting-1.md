@@ -60,7 +60,7 @@ Zoom Meeting(https://us04web.zoom.us/j/71339084810?pwd=Zm1Kd0V0by83b0JjUjV4S0gvV
 4.Research about Java Frameworks so that in the next meeting the framework which will be used in project can be fixed.
 
 | Action          | Allocated Team Member | Deadline |
-| --------------- | --------------- | --------------- |
+| --------------- | :---------------: | --------------- |
 | Action-1 | UKP | 03-03-2021 |
 | Action-2 | AA,RA | 04-03-2021 |
 | Action-3 | PB,SK,UKP| 04-03-2021 |
