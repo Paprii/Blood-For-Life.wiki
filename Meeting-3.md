@@ -26,7 +26,7 @@ Zoom Meeting(https://us04web.zoom.us/j/6778619302?pwd=OFJwUExuUWZhQnp1dWNkZDYxOU
 
 2.More Coding Standard should be added in git wiki coding standard page
 
-3. Update git wiki documentation tool.
+3.Update git wiki documentation tool.
 
 4.Submit Given topics assigned of SRS.
 
