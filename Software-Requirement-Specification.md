@@ -8,6 +8,10 @@ Blood Donation is considered as one of the most valuable contribution for medica
 
 ***
 
+1.4 Document conventions:
+A recipient(who is in emergency to get blood from any source) can find out a specific blood type(available blood groups are A+, A-, B+, B-, O+, O-, AB+, AB-) by this application. There are available group of blood in our stock(here one can check out of distinguished donors and availability) which will be donated by healthy and physically stable donors (who are cordially interested to donate blood). One can search (the way to find out) to get blood using the location map (the place where blood is needed) and blood group. The recipient will be notified(after checking) with needed information. Every information about donors and stock will be updated (change of any information) dynamically. Donors also provide the active status(available or not). One can also review(statements) a donor.
+
+
 ##  2.1 Product Perspective 
 
 The importance of blood is  undeniable for a patient that has a need of blood in his/her body. Though there are a lot of people that wants to donate blood but there is no such platform for the donors to be able to know who is in need of blood .So  This new system allows solving this problem and it will create a practical and efficient way of communicating with Donors, Recipients and blood donation organization.<br>
@@ -37,3 +41,16 @@ Users can access to the system at any time by maintaining an acceptable speed. A
  RAM: Minimum 4 GB in windows and 2 GB in Linux.  Hard Disk: 32-bit version of Windows 10, at least 16 GB and for  64-bit version of Windows 10, at least 20 GB hard disk.
 **Mobile version:** 
 The absolute minimum requirements for Android is required originally a 200 MHz processor, 32 MB of RAM, and 32 MB of storage
+
+2.5 Design and Implementation Constraints: There are some constraints which cost more for the system. If those constraints can overcome then this whole system will perform best. They are –
+1.	 IOS app and windows app.
+2.	 Information flow or data flow can be controlled and more effective.
+3.	 Java can be used for more security and animation.
+4.	 No donor is available.
+5.	 Wrong update or information.
+6.	 Systematically errors.
+7.	 Mistakes of searching.
+
+2.6 User Documentation:
+Tapping search button recipient can identify available donors in provided location. He can also check donors in stock and know him/her observing their profile and reviews by previous recipients. A donor can also change his information.
+
