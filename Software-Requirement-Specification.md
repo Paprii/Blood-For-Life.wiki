@@ -1,6 +1,9 @@
-##  2.1 Product Perspective 
+## Purpose
+Blood Donation is considered as one of the most valuable contribution for medical industry, when a patient loses blood a blood transfusion must be done in-order to save the life of the patient. But in the present though there are so many donors who are willing to donate blood there is no such mechanism to keep touch with the donors and to inform them when there is a need.As a result many patients are dying in scarcity of Blood.So this project is for presenting a platform that enables a blood seeker to search for a donor who can donate blood. 
 
-Blood Donation is considered as one of the most valuable contribution for medical industry, when a patient loses blood a blood transfusion must be done in-order to save the life of the patient. But in the present though there are so many donors who are willing to donate blood there is no such mechanism to keep touch with the donors and to inform them when there is a need. This new system allows solving this problem and it will create a practical and efficient way of communicating with Donors, Recipients and blood donation organization.<br>
+##  Product Perspective 
+
+The importance of blood is  undeniable for a patient that has a need of blood in his/her body. Though there are a lot of people that wants to donate blood but there is no such platform for the donors to be able to know who is in need of blood .So  This new system allows solving this problem and it will create a practical and efficient way of communicating with Donors, Recipients and blood donation organization.<br>
 
 The following are the main features that are included in our ‘Blood For Life’ system:<br>
 
@@ -16,7 +19,7 @@ Our system provides to create profile with donor’s blood group, age, gender, l
 ***
 
 
- ## 2.4 Operating environment:
+ ## Operating environment:
 Users can access to the system at any time by maintaining an acceptable speed. Also the connections to the servers will be based on the attributes of the user like his location and server will be working 24X7 times.
 
 **Software Interface:** 
@@ -26,21 +29,4 @@ Users can access to the system at any time by maintaining an acceptable speed. A
 **Hardware Interface:** Hardware requirements will be same for both parties which are as follows: Processor: Dual Core
  RAM: Minimum 4 GB in windows and 2 GB in Linux.  Hard Disk: 32-bit version of Windows 10, at least 16 GB and for  64-bit version of Windows 10, at least 20 GB hard disk.
 **Mobile version:** 
-The absolute minimum requirements for Android is required originally a 200 MHz processor, 32 MB of RAM, and 32 MB of storage.
-***
-
-
-
-
-## 2.3 User Classes and characteristics:
-
-**System Owner:** Management Team.<br>
-**Users: Administrators:** has full privilege on the system's functions <br>
-**Donor Users:** can create  profile and update information in the profile.<br>
-**Blood Seeker Users:** Can search profile and reviews the donors.<br>
-**Blood Seeker Users with profile:** Can  create ,search or update profile and reviews the donors.<br>
-
-
-
-
-
+The absolute minimum requirements for Android is required originally a 200 MHz processor, 32 MB of RAM, and 32 MB of storage
