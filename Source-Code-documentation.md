@@ -36,3 +36,64 @@ return getImage(new URL(url, name));<br>
 return null;<br>
 }<br>
 }<br>
+
+## Doc Comment Checking Tool
+
+DocCheck is a Javadoc doclet, or "plug-in", and so requires that the Javadoc tool be installed (as part of the Java 2 Standard Edition SDK).
+
+## Descriptions
+### First Sentence
+
+The first sentence of each doc comment should be a summary sentence, containing a concise but complete description of the API item. This means the first sentence of each member, class, interface or package description. The Javadoc tool copies this first sentence to the appropriate member, class/interface or package summary. This makes it important to write crisp and informative initial sentences that can stand on their own.
+
+This sentence ends at the first period that is followed by a blank, tab, or line terminator, or at the first tag (as defined below). For example, this first sentence ends at "Prof.":
+
+/**<br>
+* This is a simulation of Prof. Knuth's MIX computer.<br>
+*/<br>
+/**<br>
+* This is a simulation of Prof. Knuth's MIX computer.<br>
+*/<br>
+However, you can work around this by typing an HTML meta-character such as "&" or "<" immediately after the period, such as:<br>
+
+/**<br>
+* This is a simulation of Prof.&nbsp;Knuth's MIX computer.<br>
+*/<br>
+
+/**<br>
+* This is a simulation of Prof.&nbsp;Knuth's MIX computer.<br>
+*/<br>
+
+or<br>
+
+/**<br>
+* This is a simulation of Prof.<!-- --> Knuth's MIX computer.<br>
+*/<br>
+
+/**<br>
+* This is a simulation of Prof.<!-- --> Knuth's MIX computer.<br>
+*/<br>
+In particular, write summary sentences that distinguish overloaded methods from each other. For example:<br>
+
+/** <br>
+* Class constructor.<br>
+*/<br>
+foo() {<br>
+...<br>
+
+/**<br>
+* Class constructor specifying number of objects to create.<br>
+*/<br>
+foo(int n) {<br>
+...<br>
+/** <br>
+* Class constructor.<br>
+*/<br>
+foo() {<br>
+...<br>
+
+/**<br>
+* Class constructor specifying number of objects to create.<br>
+*/<br>
+foo(int n) {<br>
+...<br>
