@@ -19,7 +19,8 @@ A recipient(who is in emergency to get blood from any source) can find out a spe
 The rest of the SRS contains product scope,documentation,overall description such as(Product perspective, Product functions, User classes & characteristics,Operating environment, Design & implementation,User documentation, Assumption & Depenencies),External interface requirements,System features,Non functional requirements etc.These all are organized step by step.A specific sequence is maintained to organize the document.First of all,for our software remain a homepage which gives basic idea about our software.It's contain some information about it's perpective.Different sections for different purpose.Firstly an user must register and login to become a donor.He/she can update his/her previous information.Anyone can search donar base of blood group and current location.
 
 ## 1.4  Product Scope
-### Short description:This software designed mainly for managing blood easily basis of blood group and current location.It's specially it is a non profitable software which helps poor people most.
+### Short description:
+This software designed mainly for managing blood easily basis of blood group and current location.It's specially it is a non profitable software which helps poor people most.
 
 ### Benifit:
         1.Blood procurement.
@@ -41,9 +42,9 @@ To manage people blood easily and free cost. "Save human's life" it's main visio
 To increase the useability of this software.Though it a non profitable software,if any organuzation which is related with this software can join with its database scema.
 
 ### Scope:
-1.The specification builds on the experience of users of IT technology in blood transfusion that is currently available and inform both connecting for health and commercial companies producting hardware and software.
-2.Transfusion for special requirements(for example,cytomegalovirus seronegative blood,irradiated blood or antigen negative blood).
-3.Emergency issue of blood.
+1.The specification builds on the experience of users of IT technology in blood transfusion that is currently available and inform both connecting for health and commercial companies producting hardware and software.<br>
+2.Transfusion for special requirements(for example,cytomegalovirus seronegative blood,irradiated blood or antigen negative blood).<br>
+3.Emergency issue of blood.<br>
 4.Management of returned unused blood units.
 
 
