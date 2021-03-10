@@ -33,5 +33,5 @@ Everyone should be able to use git, github wiki’s, Trello, Slack.<br>
 1.Team will use java programming language that the team will use in the project.<br>
 2.Android frameworks (for implementation purposes) that the team will use in
 the project.<br>
-3.Team has finalized decision about coding standard.
+3.Team has finalized decision about coding standard.<br>
 4.Team has finalized decision about documentation. Will use java doc
