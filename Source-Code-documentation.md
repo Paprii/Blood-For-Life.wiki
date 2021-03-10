@@ -28,7 +28,7 @@ A doc comment is written in HTML and must precede a class, field, constructor or
 * @param  name the location of the image, relative to the url argument
 * @return      the image at the specified URL
 * @see         Image
-*/
+*/<br>
 public Image getImage(URL url, String name) {<br>
 try {<br>
 return getImage(new URL(url, name));<br>
