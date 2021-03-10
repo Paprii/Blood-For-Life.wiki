@@ -8,20 +8,20 @@ Blood Donation is considered as one of the most valuable contribution for medica
 ## 1.2 Document conventions
 A recipient(who is in emergency to get blood from any source) can find out a specific blood type(available blood groups are A+, A-, B+, B-, O+, O-, AB+, AB-) by this application. There are available group of blood in our stock(here one can check out of distinguished donors and availability) which will be donated by healthy and physically stable donors (who are cordially interested to donate blood). One can search (the way to find out) to get blood using the location map (the place where blood is needed) and blood group. The recipient will be notified(after checking) with needed information. Every information about donors and stock will be updated (change of any information) dynamically. Donors also provide the active status(available or not). One can also review(statements) a donor.
 
-# 1.3  Intended Audience and Reading Suggestions:
-## Audience:
+## 1.3  Intended Audience and Reading Suggestions:
+### Audience:
  This document is mainly intented for general public who seek for blood.People of all classes will can use this document.People who are not well off,they can get benifit from this document because it's a non profitable document. 3 main audience are: 
 1.Admin
 2.Donors 
 3.Acceptors
 
-## Reading suggestions: 
+### Reading suggestions: 
 The rest of the SRS contains product scope,documentation,overall description such as(Product perspective, Product functions, User classes & characteristics,Operating environment, Design & implementation,User documentation, Assumption & Depenencies),External interface requirements,System features,Non functional requirements etc.These all are organized step by step.A specific sequence is maintained to organize the document.First of all,for our software remain a homepage which gives basic idea about our software.It's contain some information about it's perpective.Different sections for different purpose.Firstly an user must register and login to become a donor.He/she can update his/her previous information.Anyone can search donar base of blood group and current location.
 
-# 1.4  Product Scope
-## Short description:This software designed mainly for managing blood easily basis of blood group and current location.It's specially it is a non profitable software which helps poor people most.
+## 1.4  Product Scope
+### Short description:This software designed mainly for managing blood easily basis of blood group and current location.It's specially it is a non profitable software which helps poor people most.
 
-## Benifit:
+### Benifit:
         1.Blood procurement.
         2.Blood safety.
         3.Blood and blood component production.
@@ -33,14 +33,14 @@ The rest of the SRS contains product scope,documentation,overall description suc
         9.To provide online information flow for the management of blood donors and recipients.
 
 
-## Objective and goals:
+### Objective and goals:
 To manage people blood easily and free cost. "Save human's life" it's main vision.No people have to suffer for blood in their emergency situation,this is it's main objective.
 
 
-## Corporate goals:
+### Corporate goals:
 To increase the useability of this software.Though it a non profitable software,if any organuzation which is related with this software can join with its database scema.
 
-## Scope:
+### Scope:
 1.The specification builds on the experience of users of IT technology in blood transfusion that is currently available and inform both connecting for health and commercial companies producting hardware and software.
 2.Transfusion for special requirements(for example,cytomegalovirus seronegative blood,irradiated blood or antigen negative blood).
 3.Emergency issue of blood.
