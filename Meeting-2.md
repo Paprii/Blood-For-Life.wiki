@@ -16,6 +16,24 @@ Everyone should be able to use git, github wiki's, Trello, Slack.
 1.Checking and updating Trello board for this project and team. Actions and other
 details will be posted there<br>
 
+
+# Meeting Minute
+Date : 06-03-2021
+Location:Zoom meeting https://us04web.zoom.us/j/6778619302?pwd=OFJwUExuUWZhQnp1dWNkZDYxOUEvZz09
+Attendees: Umme Kulsum Papri (UKP),Rifat Ara (RA), Asoad Alvi Yeanur
+Saom (AA), Shahrin Khan (SK) , Pallabi Biswas (PB) Start Time:10 pm End
+Time:10.30 pm
+## Reminders
+=============================
+The next 6-8 weeks, we are going to work on a project.
+Everyone should be able to use git, github wiki’s, Trello, Slack.
+## Decisions
+================
+1.Team will use java programming language that the team will use in the project.
+2.Android frameworks (for implementation purposes) that the team will use in
+the project.
+3.For documentation team will use Java Doc. 4.Team has finalized decision
+about coding standard.
 2.Generate a conversation about which documentation will be granted<br>
 
 3.Present about the coding conventaion and and take everyone’s opinion and
