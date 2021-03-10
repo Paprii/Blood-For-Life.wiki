@@ -97,3 +97,37 @@ foo() {<br>
 */<br>
 foo(int n) {<br>
 ...<br>
+
+## Avoid 
+- The description below says nothing beyond what you know from reading the method name. The words "set", "tool", "tip", and "text" are simply repeated in a sentence.<br>
+
+/**<br>
+* Sets the tool tip text.<br>
+*<br>
+* @param text  the text of the tool tip<br>
+*/<br>
+public void setToolTipText(String text) {<br>
+/**<br>
+* Sets the tool tip text.<br>
+*<br>
+* @param text  the text of the tool tip<br>
+*/<br>
+public void setToolTipText(String text) {<br>
+Preferred - This description more completely defines what a tool tip is, in the larger context of registering and being displayed in response to the cursor.<br>
+
+/**<br>
+* Registers the text to display in a tool tip.   The text <br>
+* displays when the cursor lingers over the component.<br>
+*<br>
+* @param text  the string to display.  If the text is null, <br>
+*              the tool tip is turned off for this component.<br>
+*/<br>
+public void setToolTipText(String text) {<br>
+/**<br>
+* Registers the text to display in a tool tip.   The text <br>
+* displays when the cursor lingers over the component.<br>
+*<br>
+* @param text  the string to display.  If the text is null, <br>
+*              the tool tip is turned off for this component.<br>
+*/<br>
+public void setToolTipText(String text) {<br>
