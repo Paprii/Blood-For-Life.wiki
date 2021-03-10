@@ -1,1 +1,27 @@
-## Our user stories 
+# Things to do
+
+User story: As a monitor, I want to assure the safety of 
+    the donor.
+Plots:
+1. Do not know the activities of blood donation.
+2. Never dealed with blood donation.
+3. Recipient deny to follow the rules and regulation.
+4. Recipient has no valid reason to receive blood.
+5. Recipent does not have the opportunity to care donor.
+6. Ignorance of blood donation.
+7. Distance issues.
+8. No emergency service for donor.
+
+# Stock
+
+User story: As a recipient, I want to know the update and 
+availability of blood donor of particular blood group.
+
+Plots:
+1. Update of increasing or decreasing donors by relating their personal information and donation date.
+2. Given information isn't valid.
+3. Poor network connection.
+4. Wrong calculation.
+5. Lack of given information.
+6. Donors are not interested to donate.
+
