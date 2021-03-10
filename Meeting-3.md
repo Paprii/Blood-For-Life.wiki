@@ -13,15 +13,15 @@ Zoom Meeting(https://us04web.zoom.us/j/6778619302?pwd=OFJwUExuUWZhQnp1dWNkZDYxOU
 3.Papri(UKP)<br>
 4.Pallabi(PB)<br>
 5.Shahrin(SK)<br>
-## Start Time-End Time
+###  Start Time-End Time
 10.00 PM - 11.05 PM
-## Decisions
+### Decisions
 1.Two Section of the beginning of Software Requirements Specification have to completed first.<br>
 
 2.Informal Short meetings will be conducted when there is a complex task in hand .<br>
 
 3.As taken decision in previous meeting, git wiki page of Documentation tool should be updated with just Javadoc.<br>
-## Actions:
+### Actions:
 1.Update Trello board and assign each one to his/her specific Topics of the SRS .
 
 2.More Coding Standard should be added in git wiki coding standard page
