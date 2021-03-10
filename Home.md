@@ -1,2 +1,3 @@
 #                            Welcome to the Blood-For-Life wiki!
 ![softWare](https://i0.wp.com/www.alphr.com/wp-content/uploads/2017/02/software_engineer_professional_athlete_millions.jpg?zoom=2&resize=738%2C320&ssl=1)
+Blood Donation is considered as one of the most valuable contribution for medical industry, when a patient loses blood a blood transfusion must be done in-order to save the life of the patient. But in the present though there are so many donors who are willing to donate blood there is no such mechanism to keep touch with the donors and to inform them when there is a need.As a result many patients are dying in scarcity of Blood.So this project is for presenting a platform that enables a blood seeker to search for a donor who can donate blood.
