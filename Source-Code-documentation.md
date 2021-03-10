@@ -29,10 +29,10 @@ A doc comment is written in HTML and must precede a class, field, constructor or
 * @return      the image at the specified URL
 * @see         Image
 */
-public Image getImage(URL url, String name) {
-try {
-return getImage(new URL(url, name));
-} catch (MalformedURLException e) {
-return null;
-}
-}
+public Image getImage(URL url, String name) {<br>
+try {<br>
+return getImage(new URL(url, name));<br>
+} catch (MalformedURLException e) {<br>
+return null;<br>
+}<br>
+}<br>
