@@ -4,12 +4,13 @@
 
 ## 1.1 Purpose
 Blood Donation is considered as one of the most valuable contribution for medical industry, when a patient loses blood a blood transfusion must be done in-order to save the life of the patient. But in the present though there are so many donors who are willing to donate blood there is no such mechanism to keep touch with the donors and to inform them when there is a need.As a result many patients are dying in scarcity of Blood.So this project is for presenting a platform that enables a blood seeker to search for a donor who can donate blood. 
+
+## 1.4 Document conventions
+A recipient(who is in emergency to get blood from any source) can find out a specific blood type(available blood groups are A+, A-, B+, B-, O+, O-, AB+, AB-) by this application. There are available group of blood in our stock(here one can check out of distinguished donors and availability) which will be donated by healthy and physically stable donors (who are cordially interested to donate blood). One can search (the way to find out) to get blood using the location map (the place where blood is needed) and blood group. The recipient will be notified(after checking) with needed information. Every information about donors and stock will be updated (change of any information) dynamically. Donors also provide the active status(available or not). One can also review(statements) a donor.
+
 # 2 Overall Description
 
 ***
-
-## 1.4 Document conventions:
-A recipient(who is in emergency to get blood from any source) can find out a specific blood type(available blood groups are A+, A-, B+, B-, O+, O-, AB+, AB-) by this application. There are available group of blood in our stock(here one can check out of distinguished donors and availability) which will be donated by healthy and physically stable donors (who are cordially interested to donate blood). One can search (the way to find out) to get blood using the location map (the place where blood is needed) and blood group. The recipient will be notified(after checking) with needed information. Every information about donors and stock will be updated (change of any information) dynamically. Donors also provide the active status(available or not). One can also review(statements) a donor.
 
 
 ##  2.1 Product Perspective 
@@ -42,7 +43,8 @@ Users can access to the system at any time by maintaining an acceptable speed. A
 **Mobile version:** 
 The absolute minimum requirements for Android is required originally a 200 MHz processor, 32 MB of RAM, and 32 MB of storage
 
-## 2.5 Design and Implementation Constraints: There are some constraints which cost more for the system. If those constraints can overcome then this whole system will perform best. They are –
+## 2.5 Design and Implementation Constraints<br>
+There are some constraints which cost more for the system. If those constraints can overcome then this whole system will perform best. They are –
 1.	 IOS app and windows app.
 2.	 Information flow or data flow can be controlled and more effective.
 3.	 Java can be used for more security and animation.
