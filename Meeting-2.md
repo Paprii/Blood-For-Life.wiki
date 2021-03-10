@@ -18,17 +18,18 @@ details will be posted there<br>
 
 
 # Meeting Minute
-Date : 06-03-2021
-Location:Zoom meeting https://us04web.zoom.us/j/6778619302?pwd=OFJwUExuUWZhQnp1dWNkZDYxOUEvZz09
+Date : 06-03-2021<br>
+Location:Zoom meeting https://us04web.zoom.us/j/6778619302?pwd=OFJwUExuUWZhQnp1dWNkZDYxOUEvZz09<br>
 Attendees: Umme Kulsum Papri (UKP),Rifat Ara (RA), Asoad Alvi Yeanur
-Saom (AA), Shahrin Khan (SK) , Pallabi Biswas (PB) Start Time:10 pm End
-Time:10.30 pm
-## Reminders
-=============================
-The next 6-8 weeks, we are going to work on a project.
-Everyone should be able to use git, github wiki’s, Trello, Slack.
-## Decisions
-================
+Saom (AA), Shahrin Khan (SK) , Pallabi Biswas (PB) <br>
+Start Time:10 pm <br>
+End Time:10.30 pm <br>
+## Reminders<br>
+=============================<br>
+The next 6-8 weeks, we are going to work on a project.<br>
+Everyone should be able to use git, github wiki’s, Trello, Slack.<br>
+## Decisions<br>
+================<br>
 1.Team will use java programming language that the team will use in the project.
 2.Android frameworks (for implementation purposes) that the team will use in
 the project.
