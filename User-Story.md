@@ -43,6 +43,24 @@ As a new donor, I want to update any of my information if changing any of my pre
 2.Afer updating information if anyone re-update with previous information, system will show some message.<br>
 3.If someone update his/her information very quickly such as (7 days,10 days) , this kind of updating is invalid and show a warning from the system
 
+# Searching Donor
+## User Story
+As a recipient, I want to search either a blood of specific group or along with location.
+## Confirmation
+### Success:
+1.A list of people of searched blood group or List of people with searched blood group in a specific location will be displayed.<br>
+2.If recipient searches with location and there is no donor in the location of that specific blood group then people of searched blood group in that division will be displayed.
+
+# Active Status
+## User Story
+As a Blood donor, I don’t want to be in the search result if I am not interested of donating blood.
+## Confirmation
+### Success:
+1.You can turn off your active status if you are not interested to donate blood for a specific period of time<br>
+2.Display message: “You are inactive for 300 days in the last year-issue a note about your inactiveness.”<br>
+
+
+
 
 
 
