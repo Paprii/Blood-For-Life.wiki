@@ -25,6 +25,15 @@ Plots:
 5. Lack of given information.
 6. Donors are not interested to donate.
 
-# 1.Add new donor:
-## User story: As a new donor, I want to add myself this system.
+# Add new donor:
+## User story:
+ As a new donor, I want to add myself this system.
+## Confirmation:
+1.If donor’s age/weight is under considerable age/weight, he/she can’t
+be a donor.
+2. If someone sick/week/physically not eligible to donate blood, he/she can’t add himself/herself as a new donor.
+3.If anyone want to be a new donor from abroad (outside of Bangladesh), this will not possible.
+4.After adding as a valid donor, if someone’s have no performance to donate blood, totally inactive his/her membership will be canceled after a specific period of time.
+
+
 
