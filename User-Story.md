@@ -30,10 +30,19 @@ Plots:
  As a new donor, I want to add myself this system.
 ## Confirmation:
 1.If donor’s age/weight is under considerable age/weight, he/she can’t
-be a donor.
-2. If someone sick/week/physically not eligible to donate blood, he/she can’t add himself/herself as a new donor.
-3.If anyone want to be a new donor from abroad (outside of Bangladesh), this will not possible.
+be a donor.<br>
+2. If someone sick/week/physically not eligible to donate blood, he/she can’t add himself/herself as a new donor.<br>
+3.If anyone want to be a new donor from abroad (outside of Bangladesh), this will not possible.<br>
 4.After adding as a valid donor, if someone’s have no performance to donate blood, totally inactive his/her membership will be canceled after a specific period of time.
+
+# Update donor details:
+## User story:
+As a new donor, I want to update any of my information if changing any of my previous data.
+## Confirmation:
+1.Donor’s current (present address) location is automatically changing with his/her current movement. It doesn’t need to change from database. If donor’s permanent address is changed it need to update from database.<br>
+2.Afer updating information if anyone re-update with previous information, system will show some message.<br>
+3.If someone update his/her information very quickly such as (7 days,10 days) , this kind of updating is invalid and show a warning from the system
+
 
 
 
