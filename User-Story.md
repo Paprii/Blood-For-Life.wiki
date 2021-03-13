@@ -25,3 +25,6 @@ Plots:
 5. Lack of given information.
 6. Donors are not interested to donate.
 
+# 1.Add new donor:
+## User story: As a new donor, I want to add myself this system.
+
