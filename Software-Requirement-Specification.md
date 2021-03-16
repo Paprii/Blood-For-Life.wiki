@@ -74,6 +74,17 @@ Our system provides to create profile with donor’s blood group, age, gender, l
 ***
 
 
+## 2.3 User Classes and characteristics:<br><br><br>
+**System Owner:** Management Team.<br><br>
+**Users:** Administrators: has full privilege on the system's functions <br><br>
+**Donor Users:** can create  profile and update information in the profile.<br><br>
+**Blood Seeker Users:** Can search profile and reviews the donors.<br><br>
+**Blood Seeker Users with profile:** Can  create ,search or update profile and reviews the donors<br><br>
+
+***
+
+
+
  ## 2.4 Operating environment:
 Users can access to the system at any time by maintaining an acceptable speed. Also the connections to the servers will be based on the attributes of the user like his location and server will be working 24X7 times.
 
@@ -98,4 +109,6 @@ There are some constraints which cost more for the system. If those constraints 
 
 ## 2.6 User Documentation:
 Tapping search button recipient can identify available donors in provided location. He can also check donors in stock and know him/her observing their profile and reviews by previous recipients. A donor can also change his information.
+
+
 
