@@ -55,10 +55,15 @@ public boolean isEquilateralTriangle(int b, int c, int d) {<br/>
  //code goes here<br/>
  }<br/>
 
+
 ### 1.5 Package names:
 Package names are all lowercase and consist of nouns.<br/>
 Example:<br/>
 package anotherpackage;<br/>
+### 1.5 Static Field names:
+Static field names should start with s .<br/>
+Example:<br/>
+private static int sVar.<br/>
 
 ## 2.Format Conventions:<br/>
 ### 2.1 Indentation and Braces:<br/>
@@ -88,6 +93,20 @@ Example:<br/>
 if (username == null) {<br/>
 //code goes here<br/>
  }<br/>
+## 3.XML Conventions:<br/>
+### 3.1 Layout Files:<br/>
+Layout files should match the name of the Android components that they are intended.<br/>
+Example:<br/>
+layout file for LoginActivity.class should be named as activity_login.xml.<br/>
+### 3.2 Layout Resource ID:<br/>
+Layout resource id should use this naming convention where possible: <layout name>_<object type>_<object name><br/>
+Example:<br/>
+profile_imageview_avatar.<br/>
+### 3.3 Drawable Files:<br/>
+Drawable files should be named as <prefix>_<description>, prefixes used for icons, buttons, and action Bar are ic_, btn_, ab_ respectively.<br/>
+Example:<br/>
+btn_sign_up.xml, dialog_warning.xml, menu_primary.xml.<br/>
+
 
 
 
