@@ -95,9 +95,10 @@ if (username == null) {<br/>
  }<br/>
 ## 3.XML Conventions:<br/>
 ### 3.1 Layout Files:<br/>
-Layout files should match the name of the Android components that they are intended.<br/>
+* Layout files should match the name of the Android components that they are intended.<br/>
 Example:<br/>
 layout file for LoginActivity.class should be named as activity_login.xml.<br/>
+* Put the android:id as the first attribute in the XML.<br/>
 ### 3.2 Layout Resource ID:<br/>
 Layout resource id should use this naming convention where possible: <layout name>_<object type>_<object name><br/>
 Example:<br/>
@@ -106,6 +107,34 @@ profile_imageview_avatar.<br/>
 Drawable files should be named as <prefix>_<description>, prefixes used for icons, buttons, and action Bar are ic_, btn_, ab_ respectively.<br/>
 Example:<br/>
 btn_sign_up.xml, dialog_warning.xml, menu_primary.xml.<br/>
+### 3.4 Naming convention for component in xml files:<br/>
+All components for X activity must start with the activity name all component should have prefix or short name like btn for Button.<br/>
+Example:<br/>
+Name for login activity component should be like -
+
+activity_login_btn_login<br/>
+activity_login_et_username<br/>
+activity_login_et_password<br/>
+
+### Short name for Major Components:<br/>
+Button - btn<br/>
+EditText - et<br/>
+TextView - tv<br/>
+ProgressBar - pb<br/>
+Checkbox - chk<br/>
+RadioButton - rb<br/>
+ToggleButton - tb<br/>
+Spinner - spn<br/>
+Menu - mnu<br/>
+ListView - lv<br/>
+GalleryView - gv<br/>
+LinearLayout -ll<br/>
+RelativeLayout - rl<br/>
+### 3.5 Naming convention for Object:<br/>
+* Prefix with the type of object. For example a TextView which contains a name would be tvName. An EditView with a password would be etPass.<br/>
+* If it's not an object type just name it by it's function. For example, if it's a string that holds the ID, name it as **id**, not **stringId**. The IDE will tell you when it's a string or a float or a long.<br/>
+* Keep it legible. Use something like **Pass** instead of **Password**.
+
 
 
 
