@@ -23,16 +23,16 @@ Pallabi(PB)	Worked Individually but joined meeting.
 
 # Obstacles (From Beginning of the Sprint till the meeting):
 **Team Member**	**Obstacles**	**Solution **<br>
-Saom(AA)	Running Android Emulator on PC is to slow.	Will have to use physical android device instead <br>
-Rifat(RA)	Facing issue Unit testing in JUnit.	Trying to do more research and compare with kotlin. <br>
-Papri(UKP)	Facing issue with emulator .	Will have to use physical android device instead. <br>
+**Saom(AA)** :	Running Android Emulator on PC is to slow.	Will have to use physical android device instead <br>
+**Rifat(RA) :**	Facing issue Unit testing in JUnit.	Trying to do more research and compare with kotlin. <br>
+**Papri(UKP) :**	Facing issue with emulator .	Will have to use physical android device instead. <br>
 
 # Commitment :
 
 Team Member	Commitment <br>
-Saom(AA)	Making PC ready for presentation. <br>
-Rifat(RA)	Confirm Proper net connection before presentation. <br>
-Papri(UKP)	Make sure that emulator will run fluently before presentation. <br>
+**Saom(AA):**	Making PC ready for presentation. <br>
+**Rifat(RA):**	Confirm Proper net connection before presentation. <br>
+**Papri(UKP):**	Make sure that emulator will run fluently before presentation. <br>
 
 
 
