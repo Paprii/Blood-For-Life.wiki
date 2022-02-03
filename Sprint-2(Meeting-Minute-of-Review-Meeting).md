@@ -15,11 +15,11 @@ As a review meeting, we have discussed each individual member’s accomplishment
 
 # Accomplishment (From Beginning of the Sprint till the meeting):
 Team Member	Accomplishment
-Saom(AA)	 Completed “search” feature and made  Page UI  .
-Rifat(RA)	Created ‘Help and Feedback’ Feature and connect with database. 
-Papri(UKP)	Done Research on how to store data in Firebase Database.
-Shahrin(SK)	Worked Individually but joined meeting.
-Pallabi(PB)	Worked Individually but joined meeting.
+**Saom(AA):**	 Completed “search” feature and made  Page UI  .
+**Rifat(RA):**	Created ‘Help and Feedback’ Feature and connect with database. 
+**Papri(UKP):**	Done Research on how to store data in Firebase Database.
+**Shahrin(SK):**	Worked Individually but joined meeting.
+**Pallabi(PB):**	Worked Individually but joined meeting.
 
 # Obstacles (From Beginning of the Sprint till the meeting):
 **Team Member**	**Obstacles**	**Solution **<br>
